@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Algorytmy - Interaktywnie</title>
+  <link href="/styles/style.css" rel="stylesheet">
+</head>
+<body>
+  <h1>Algorytmy interaktywne</h1>
+
+  <!-- Euklides -->
+<section>
+  <h2>Algorytm Euklidesa (NWD)</h2>
+  <input type="text" id="a" placeholder="a">
+  <input type="text" id="b" placeholder="b">
+  <button onclick="obliczNWD()">Oblicz NWD</button>
+  <p id="wynik"></p>
+
+</section>
+
+  <!-- Bisekcja -->
+<section>
+  <h2>Metoda bisekcji</h2>
+  <input type="text" id="formula" placeholder="np. x^2 - 4">
+  <input type="text" id="left" placeholder="lewy koniec">
+  <input type="text" id="right" placeholder="prawy koniec">
+  <input type="text" id="accuracy" placeholder="dokładność">
+  <button onclick="obliczBisekcja()">Oblicz pierwiastek</button>
+
+  <p id="wynik"></p>
+</section>
+
+
+  <!-- Sito Eratostenesa -->
+  <section>
+    <h2>Sito Eratostenesa</h2>
+    <input type="text" id="n" placeholder="górny zakres">
+    <button onclick="obliczPrimes()">Oblicz liczby pierwsze</button>
+
+    <p id="wynik"></p>
+  </section>
+
+  <!-- Monte Carlo -->
+  <section>
+    <h2>Monte Carlo - Wyznacznik macierzy</h2>
+    <input type="text" id="matrix" placeholder="np. 1,2,3;0,1,4;5,6,0">
+    <input type="text" id="trials" placeholder="liczba prób">
+    <button onclick="obliczMonteCarlo()">Oblicz wyznacznik</button>
+
+    <p id="wynik"></p>
+  </section>
+
+  
+  <script src="/script/script.js"></script>
+</body>
+</html>
